@@ -1,6 +1,6 @@
 {
 	"name": "front-end",
-	"version": "4.0.29",
+	"version": "4.0.30",
 	"description": "Public history site for The Restoration",
 	"author": "Jacob Anderson",
 	"keywords": [],
@@ -57,7 +57,7 @@
 		"@types/nprogress": "^0.2.3",
 		"@vitejs/plugin-vue": "^6.0.11",
 		"@vue/server-renderer": "^3.5.46",
-		"beasties-renderer": "npm:beasties@^0.5.5",
+		"beasties-renderer": "npm:beasties@^0.5.7",
 		"cypress": "^16.4.0",
 		"jsdom": "^31.0.1",
 		"rollup": "4.68.9",

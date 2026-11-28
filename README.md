@@ -29,7 +29,7 @@ Unhead 3 uses its supported Vue server renderer independently of ViteSSG 28's in
 head; the browser gets a separate client head. The page-render hook preserves structured metadata and serializes the
 head without a DOM emulation pass or cross-major casts.
 
-Beasties 0.5.5 is installed as `beasties-renderer` and called explicitly after head rendering. ViteSSG's legacy optimizer
+Beasties is installed as `beasties-renderer` and called explicitly after head rendering. ViteSSG's legacy optimizer
 is disabled rather than forcing its incompatible optional peer. Full stylesheets and dynamic inline styles remain
 intact, with no script-based stylesheet loader. Every missing-stylesheet warning fails the build, including repeats.
 
