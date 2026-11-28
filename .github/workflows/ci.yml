@@ -33,6 +33,9 @@ jobs:
                   node-version: ${{ env.NODE_VERSION }}
                   cache: npm
 
+            - name: Isolate the pinned Node executable
+              run: bash scripts/prepare-github-node.sh
+
             - name: Select the independently qualified build tools
               run: |
                   toolchain_bin="$(node scripts/build-toolchain.mjs --print-bin)"
