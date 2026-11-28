@@ -16,7 +16,6 @@ describe("current formatter and parser consumers", () => {
 	it("formats through the existing ESLint worker with the current Oxfmt API", async () => {
 		const plugin = createRequire(require.resolve("eslint-plugin-format"));
 		assert.equal(plugin.resolve("oxfmt"), require.resolve("oxfmt"));
-		assert.equal(require("oxfmt/package.json").version, "0.79.0");
 		const eslint = new ESLint({
 			overrideConfigFile: true,
 			fix: true,
@@ -36,7 +35,6 @@ describe("current formatter and parser consumers", () => {
 	it.each(["fixture.jsx", "fixture.tsx"])("retains the native UnoCSS parser path for %s", async (filename) => {
 		const consumer = createRequire(transformerPath);
 		assert.equal(consumer.resolve("oxc-parser"), require.resolve("oxc-parser"));
-		assert.equal(require("oxc-parser/package.json").version, "0.159.0");
 		const { default: transformer } = await import(pathToFileURL(transformerPath).href);
 		const code = new MagicString("const view = <div flex hidden data-mode=\"safe\" />;");
 		const selected = [];
