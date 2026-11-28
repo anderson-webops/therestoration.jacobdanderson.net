@@ -1,7 +1,7 @@
 {
 	"name": "therestoration-monorepo",
 	"type": "module",
-	"version": "4.0.28",
+	"version": "4.0.29",
 	"private": true,
 	"packageManager": "npm@12.2.2",
 	"engines": {
